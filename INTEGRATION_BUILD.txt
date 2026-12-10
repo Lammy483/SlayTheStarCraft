@@ -1,4 +1,0 @@
-release_version=1.2.0
-source_baseline=v1.1.2-dev51
-release_channel=stable
-github_status=pending
